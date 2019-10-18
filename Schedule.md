@@ -6,7 +6,7 @@
 - Going over resources: books, videos, etc.
 - Setting up Scheme
 
-## Second meeting
+## Second meeting (10/22/2019)
 
 #### Ahead of time:
 
