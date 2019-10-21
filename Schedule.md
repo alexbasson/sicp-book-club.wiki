@@ -22,6 +22,8 @@ Solutions to exercises.
 
 ## Third meeting (TBD)
 
+#### Ahead of time:
+
 - Read: [Sections 1.1.7 through 1.1.8](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book-Z-H-4.html#%_toc_%_sec_1.1.7)
 - Watch:
     - From 1986 series: [Lecture 1B](https://youtu.be/V_7mmwpgJHU?list=PLE18841CABEA24090)
