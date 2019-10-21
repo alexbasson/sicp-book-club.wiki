@@ -27,5 +27,5 @@ Solutions to exercises.
 - Read: [Sections 1.1.7 through 1.1.8](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book-Z-H-4.html#%_toc_%_sec_1.1.7)
 - Watch:
     - From 1986 series: [Lecture 1B](https://youtu.be/V_7mmwpgJHU?list=PLE18841CABEA24090)
-    - From 2004 series: [Lecture 3](https://youtu.be/Yj1fm4PVQPM?list=PL7BcsI5ueSNFPCEisbaoQ0kXIDX9rR5FF)
+    - From 2004 series: [Lecture 3](https://youtu.be/Yj1fm4PVQPM?list=PL7BcsI5ueSNFPCEisbaoQ0kXIDX9rR5FF) (just the first half, from 0:00 to 13:48; feel free to watch the whole thing, of course, but only the first half is relevant to the exercises)
 - Do: Exercises 1.6 through 1.8
